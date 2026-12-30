@@ -1,0 +1,15 @@
+body{font-family:Tahoma,sans-serif;background:linear-gradient(160deg,#042f2e,#0f172a);min-height:100vh;color:#f1f5f9;max-width:520px;margin:auto;padding:20px}
+header{text-align:center}
+.logo{font-size:56px}
+h1{margin:4px 0;font-size:36px;color:#2dd4bf}
+.box{background:#fff;border-radius:18px;padding:14px;margin-top:18px}
+textarea{width:100%;box-sizing:border-box;height:140px;border:0;outline:0;resize:none;font-family:inherit;font-size:16px}
+button{width:100%;border:0;border-radius:12px;padding:14px;font-family:inherit;font-size:17px;cursor:pointer}
+#check{background:#0d9488;color:#fff}
+#clear{background:transparent;color:#94a3b8;margin-top:6px}
+.card{background:#1e293b;border-radius:14px;padding:14px;margin-top:10px;border-right:6px solid #eab308}
+.bad{border-color:#ef4444}
+.ok{border-color:#22c55e}
+.bar{background:#334155;border-radius:6px;height:10px;margin-top:10px}
+.bar div{height:10px;border-radius:6px;background:#2dd4bf}
+footer{text-align:center;color:#94a3b8;font-size:13px;margin-top:20px}
